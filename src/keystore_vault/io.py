@@ -1,3 +1,4 @@
 import json
 def load(path):
-    return json.load(open(path))
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
